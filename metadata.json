@@ -1,0 +1,6 @@
+{
+  "name": "TypeC Voice Detector Pro",
+  "description": "Smart USB Type-C charger, earphone, OTG, PC detector with Hindi TTS voice alerts, battery health & charging analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TypeC Voice Detector Pro</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_graph">Graph</string>
+    <string name="nav_settings">Settings</string>
+    <string name="widget_description">Shows live Battery %, Type-C status, and Temperature</string>
+    <string name="notification_channel_name">Type-C Monitor Service</string>
+    <string name="notification_channel_desc">Monitors Type-C charger, earphones, OTG, and battery alerts</string>
+    <string name="hero_banner_desc">Type-C acoustic wave hardware visualization</string>
+    <string name="voice_command_label">Voice Command</string>
+    <string name="voice_command_hint">Bol kar poochein: "Battery kitni hai"</string>
+    <string name="left_right_test_label">Left-Right Earphone Test</string>
+    <string name="cable_speed_test_label">Cable Speed Test</string>
+    <string name="save_pc_name_title">Naya PC Detect Hua</string>
+    <string name="save_pc_name_hint">PC ka naam likhein (e.g. Office Laptop)</string>
+    <string name="save_button">Save</string>
+    <string name="cancel_button">Cancel</string>
+</resources>

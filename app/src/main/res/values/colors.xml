@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF070C16</color>
+    <color name="obsidian_card">#FF10192A</color>
+    <color name="cyan_accent">#FF00E5FF</color>
+    <color name="emerald_accent">#FF00E676</color>
+    <color name="amber_accent">#FFFFB300</color>
+    <color name="coral_alert">#FFFF5252</color>
+    <color name="text_primary">#FFF1F5F9</color>
+    <color name="text_secondary">#FF94A3B8</color>
+</resources>
